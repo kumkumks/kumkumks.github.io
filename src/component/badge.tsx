@@ -1,6 +1,6 @@
 ﻿import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons'
-import { faEnvelope, faFileLines } from '@fortawesome/free-solid-svg-icons'
+import { faEnvelope } from '@fortawesome/free-solid-svg-icons'
 import { motion } from 'motion/react'
 
 const badgeData = [
@@ -24,13 +24,6 @@ const badgeData = [
     link: 'https://mail.google.com/mail/?view=cm&fs=1&to=contact.kumkumsharma%40gmail.com',
     icon: faEnvelope,
     style: 'w-[150px] bg-red-600 text-white hover:bg-red-700 hover:bg-white/80 hover:text-red-600 hover:translate-y-0.5',
-  },
-  {
-    id: 4,
-    name: 'Case Studies',
-    link: 'https://kumkumks.github.io/case-study/',
-    icon: faFileLines,
-    style: 'w-[150px] bg-violet-700 text-white hover:bg-violet-800 hover:bg-white/80 hover:text-violet-700 hover:translate-y-0.5',
   },
 ]
 
